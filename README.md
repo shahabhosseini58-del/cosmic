@@ -39,3 +39,4 @@ npm run dev
 
 🚀 **کهکشان دانش را فتح کنید!**
 # cosmic
+# cosmic
